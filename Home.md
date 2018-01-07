@@ -27,6 +27,7 @@ The bot will need permissions in that channel to manage messages which can be se
 
 # Usage
 Available Commands
+
 !add game name key - this will add a new key to the database. This should be done in a DM with the bot
 
 !listkeys - Lists current games and the number of available keys
