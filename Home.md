@@ -16,7 +16,7 @@ Finally the path to the keys file needs to be an absolute path to where you wish
 All of these settings need to be contained with quotes
 
 # Running
-Now that you have a built and setup you will need to invite the bot in to your server on which you have manage server permissions. You can do this through this url
+Now that you have it built and setup you will need to invite the bot in to your server on which you have manage server permissions. You can do this through this url
 > https://discordapp.com/oauth2/authorize?&client_id=BOT_CLIENT_ID_VALUE&scope=bot&permissions=0
 
 You will need your bot client ID which is available on your discord application page at the top
